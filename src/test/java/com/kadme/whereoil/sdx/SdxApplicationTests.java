@@ -1,0 +1,13 @@
+package com.kadme.whereoil.sdx;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SdxApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}

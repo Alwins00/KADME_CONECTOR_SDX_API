@@ -1,0 +1,25 @@
+server:
+  port: 9008
+
+sdx:
+  base-url: https://eco01-sdx.intergraphsmartcloud.com
+  files-retrieve-url-template: /ecpsdxserver/api/v2/SDA/Files('{fileId}')/Intergraph.SPF.Server.API.Model.RetrieveFileURLs
+  timeouts:
+    connect-ms: 4000
+    read-ms: 20000
+
+oauth:
+  token-url: "https://auth.intergraphsmartcloud.com/oauth2/aus616h3yo8HsrONn0i7/v1/token"
+  grant-type: "client_credentials"
+  client-id: "0oa966q9z0HudD1B60i7"
+  client-secret: "JcpdS9L31e8vJrz6FZ6e40jUiTSxoliRh5W_4vp9"
+  scope: "F253F442-B7EB-40F1-BFED-AFFF10365741 ingr.api"
+  username: "pruebagigante2@ecopetrol.com.co"
+  password: "AmarilloEcp2024$"
+
+  logging:
+    level:
+      com.kadme.whereoil.sdx: DEBUG
+      org.springframework.web.reactive.function.client: DEBUG
+      reactor.netty: DEBUG
+      reactor.netty.http.client: DEBUG

@@ -1,0 +1,12 @@
+# Ejemplo de terraform.tfvars
+aws_region       = "us-east-2"
+vpc_id           = "vpc-0149a9acd01ca8f95"
+subnet_ids       = ["subnet-0089e6102c0b54606", "subnet-060bd97607d44007b", "subnet-01ebf4aeabecefefa"]
+instance_type    = "t3.micro"
+key_pair_name    = "key_app_file_view_kadme"
+s3_bucket        = "s3.bucket.kadme"
+s3_key           = "sdx-0.0.1-SNAPSHOT.jar"
+app_port         = 9008
+ssh_cidr_allowlist = ["AAA.BBB.CCC.DDD/32"]
+app_cidr_allowlist = ["0.0.0.0/0"]
+open_8080        = false
